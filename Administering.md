@@ -7,7 +7,7 @@ Live.Password: Qsx159357!
 
 VM.Password: Qaz12345
 
-D2_V2 - 7GB Ram + 2Core + 100GB SSD
+D2_V2 - 7GB Ram + 2Core + 100GB SSD Ubuntu Server 16.04 LTS
 
 PORT SETUP:
 
