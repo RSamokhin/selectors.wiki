@@ -16,23 +16,25 @@ PORT SETUP:
 
 Live.Account: selectors.alpha@outlook.com
 
-
 VM.Login: developer-alpha
 
-
+ADDRESS: selectors-alpha.westeurope.cloudapp.azure.com
 
 **Beta** 
 
 Live.Account: selectors.beta@outlook.com
 
-Live.Password: Qsx159357!
+VM.Login: developer-beta
 
+ADDRESS: selectors-beta.westeurope.cloudapp.azure.com
 
 **Prod** 
 
 Live.Account: selectors.prod@outlook.com
 
-Live.Password: Qsx159357!
+VM.Login: developer-prod
+
+ADDRESS: selectors.westeurope.cloudapp.azure.com
 
 ### Seting up Script
 
