@@ -52,4 +52,8 @@ sudo sed -i -e 's/exit 0/#exit 0/g' /etc/rc.local
 sudo bash -c "echo 'iptables -A PREROUTING -t nat -i eth0 -p tcp --dport 80 -j REDIRECT --to-port 3000' >> /etc/rc.local"
 sudo bash -c "echo 'exit 0' >> /etc/rc.local"
 sudo sed -i -e "s/#listen_addresses = 'localhost'/listen_addresses = '*'/g" /etc/postgresql/9.4/main/postgresql.conf 
+sudo sed -i -e 's/host/#host/g' /etc/postgresql/9.4/main/pg_hba.conf
+sudo bash -c "host all all  0.0.0.0/0 md5' >> /etc/postgresql/9.4/main/pg_hba.conf"
+
+
 ```
